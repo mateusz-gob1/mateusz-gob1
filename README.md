@@ -2,7 +2,7 @@
 
 # Mateusz Gołębiowski
 
-**Software Developer → AI/ML Engineer**
+**AI Engineer**
 Agentic systems · RAG · MLOps · Football analytics
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mateusz%20Go%C5%82%C4%99biowski-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateusz-go%C5%82%C4%99biowski1/)
@@ -15,7 +15,7 @@ Agentic systems · RAG · MLOps · Football analytics
 
 ### 👋 About
 
-Software Developer at **Ericsson** (4+ years, C++ / Java / Python), now building toward AI/ML engineering through hands-on, shipped projects: LLM agents, RAG pipelines and production-style MLOps.
+**AI Engineer** in banking. Previously a Software Developer at **Ericsson** (5+ years, C++ / Java / Python). In my own projects I build LLM agents, RAG pipelines and production-style MLOps.
 MSc in Big Data (SGH Warsaw) — thesis on ML-based football analytics.
 
 ### 🚀 Projects
